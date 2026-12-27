@@ -82,7 +82,7 @@ namespace OgrenciNotTakip
                 Console.WriteLine(ad[i] + " | Vize: " + notlar[i, 0] + " | Final: " + notlar[i, 1] + " | Ort: " + ort[i].ToString("0.00") + " | Harf: " + harf[i]);
             }
 
-            // dizi metotlariyla buyukten kucuge siralama
+             // dizi metotlariyla buyukten kucuge siralama
             Array.Sort(ort, ad);
             Array.Reverse(ort);
             Array.Reverse(ad);
