@@ -32,7 +32,7 @@ namespace OgrenciNotTakip
                     Console.Write("Adi: ");
                     string giris = Console.ReadLine();
                     int s;
-                    if (int.TryParse(giris, out s) || string.IsNullOrWhiteSpace(giris) "")
+                    if (int.TryParse(giris, out s) || string.IsNullOrWhiteSpace(giris))
                     {
                         Console.WriteLine("Isim hatali!");
                     }
@@ -103,7 +103,8 @@ namespace OgrenciNotTakip
             {
                 Console.WriteLine((i + 1) + ". " + ad[i] + " : " + ort[i].ToString("0.00"));
             }
-
+            Console.WriteLine("\nEn Yuksek: " + ad[0] + " (" + ort[0].ToString("0.00") + ")");
+            Console.WriteLine("En Dusuk: " + ad[n - 1] + " (" + ort[n - 1].ToString("0.00") + ")");
             // ozyinelemeli metotlarla hesaplama
             double toplam = ToplamBul(ort, 0);
             double sinifOrt = toplam / n;
