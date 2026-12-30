@@ -32,7 +32,7 @@ namespace OgrenciNotTakip
                     Console.Write("Adi: ");
                     string giris = Console.ReadLine();
                     int s;
-                    if (int.TryParse(giris, out s) || giris == "")
+                    if (int.TryParse(giris, out s) || string.IsNullOrWhiteSpace(giris) "")
                     {
                         Console.WriteLine("Isim hatali!");
                     }
