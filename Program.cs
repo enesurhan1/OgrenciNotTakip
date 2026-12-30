@@ -81,7 +81,18 @@ namespace OgrenciNotTakip
             {
                 Console.WriteLine(ad[i] + " | Vize: " + notlar[i, 0] + " | Final: " + notlar[i, 1] + " | Ort: " + ort[i].ToString("0.00") + " | Harf: " + harf[i]);
             }
-
+  Console.Write("\nAranacak isim: ");
+            string aranan = Console.ReadLine().Trim().ToUpper();
+            bool bulundu = false;
+            for (int i = 0; i < n; i++)
+            {
+                if (ad[i].Contains(aranan))
+                {
+                    Console.WriteLine(ad[i] + " | Ort: " + ort[i].ToString("0.00") + " | Harf: " + harf[i]);
+                    bulundu = true;
+                }
+            }
+            if (!bulundu) Console.WriteLine("Ogrenci bulunamadi.");
              // dizi metotlariyla buyukten kucuge siralama
             Array.Sort(ort, ad);
             Array.Reverse(ort);
